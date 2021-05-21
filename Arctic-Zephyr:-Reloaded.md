@@ -12,7 +12,7 @@ Artic Zephyr: Reloaded provides several home menu viewtypes:
 * Vertical
 * Classic
 
-> The view type of the can be set in the Skin settings -> Home -> Home menu style
+> The view type can be set in the Skin settings -> Home -> Home menu style
 
 # Customizing the home menu
 
